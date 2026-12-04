@@ -1,0 +1,10 @@
+Add your profile pictures to this folder. Use these exact filenames:
+
+youtube.jpg
+tiktok1.jpg
+tiktok2.jpg
+telegram-admin.jpg
+telegram-channel.jpg
+instagram.jpg
+
+JPG images are recommended. Keep the filenames lowercase.
