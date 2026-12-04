@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<title>JV-60FPS | Official Social Hub</title>
+<style>
+:root{--bg:#090b12;--panel:#111522;--panel2:#171d2d;--text:#f5f7ff;--muted:#9ba5bb;--line:rgba(255,255,255,.09);--accent:#8b7cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#25214b 0,transparent 42%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.2px}.brand-mark{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,#8b7cff,#42d6c5);display:grid;place-items:center;color:#080a12;font-weight:950}
+.navtag{font-size:12px;color:#c6cbe0;border:1px solid var(--line);border-radius:30px;padding:8px 12px}
+.hero{text-align:center;padding:76px 0 45px}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:#bcb4ff;background:rgba(139,124,255,.11);border:1px solid rgba(139,124,255,.25);padding:8px 13px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.dot{width:7px;height:7px;border-radius:50%;background:#55e6b1;box-shadow:0 0 12px #55e6b1}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-2.8px;margin:22px 0 14px}h1 span{background:linear-gradient(90deg,#a89cff,#69e5d1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:570px;margin:0 auto;color:var(--muted);font-size:16px;line-height:1.7}
+.creator{max-width:760px;margin:22px auto 0;padding:17px 20px;background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:16px;color:#d8dcef;font-size:14px;line-height:1.6}
+.section-head{display:flex;align-items:end;justify-content:space-between;margin:30px 0 18px}.section-head h2{font-size:22px;margin:0;letter-spacing:-.5px}.section-head p{margin:0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.card{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018)),var(--panel);border:1px solid var(--line);border-radius:20px;padding:21px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(160,148,255,.45)}
+.card-top{display:flex;align-items:center;gap:14px}.icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:22px;font-weight:800;background:var(--tint);color:var(--tone);flex:0 0 48px}.icon.avatar{overflow:hidden}.icon.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.meta{min-width:0;flex:1}.meta h3{font-size:17px;margin:0 0 4px}.handle{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.live{font-size:10px;text-transform:uppercase;letter-spacing:.8px;color:#65e5b6;display:flex;align-items:center;gap:6px;white-space:nowrap}.live:before{content:"";width:6px;height:6px;background:#55e6b1;border-radius:50%}
+.desc{font-size:13px;line-height:1.55;color:var(--muted);margin:17px 0}
+.actions{display:flex;gap:9px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:11px;padding:10px 14px;font-size:12px;font-weight:750;background:#f0efff;color:#111322;transition:opacity .2s}.btn:hover{opacity:.85}.btn.secondary{background:var(--panel2);color:#e6e9f5;border:1px solid var(--line)}
+.preview{display:none;margin-top:15px;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#080a10}.preview iframe{display:block;width:100%;height:280px;border:0}.preview.show{display:block}
+.contact{margin:45px 0 25px;padding:30px;border-radius:22px;text-align:center;background:linear-gradient(120deg,rgba(139,124,255,.17),rgba(66,214,197,.09));border:1px solid rgba(170,160,255,.2)}
+.contact h2{margin:0 0 8px;font-size:25px}.contact p{color:var(--muted);margin:0 0 18px;font-size:14px}
+footer{padding:25px 0 35px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;color:#7f899f;font-size:12px}
+@media(max-width:650px){.wrap{width:min(100% - 26px,520px)}nav{height:65px}.hero{padding:58px 0 32px}h1{letter-spacing:-1.8px}.grid{grid-template-columns:1fr}.section-head{align-items:start;gap:8px;flex-direction:column}.card{padding:18px}.contact{padding:25px 18px}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="brand" href="#"><span class="brand-mark">S</span><span id="brandName">OFFICIAL SOCIAL HUB</span></a><span class="navtag">OFFICIAL LINKS</span></nav>
+<header class="hero">
+  <span class="eyebrow"><i class="dot"></i> One place. All official accounts.</span>
+  <h1>Connect with <span id="heroName">Us</span></h1>
+  <p>Follow our official pages, watch the latest content, and get in touch through the links below.</p>
+  <div class="creator" id="creatorText"><strong>By the creator</strong><br>Welcome to our official social hub. Find all verified social profiles and contact details here.</div>
+</header>
+<div class="section-head"><h2>Social accounts</h2><p>Choose a platform to connect</p></div>
+<main class="grid" id="cards"></main>
+<section class="contact">
+  <h2>Owner contact</h2><p>Tap below to reveal the contact number.</p>
+  <button class="btn" id="revealContact" type="button" aria-expanded="false">☎ &nbsp; Reveal phone number</button>
+  <div id="contactReveal" hidden style="margin-top:14px;color:#f5f7ff;font-weight:750;letter-spacing:.5px">
+    <a id="contactBtn" href="tel:+8801932173560">+8801932173560</a>
+    <button class="btn secondary" id="copyContact" type="button" style="margin-left:8px">Copy number</button>
+  </div>
+</section>
+<footer><span id="footerName">© 2026 Official Social Hub</span><span>Official links · All rights reserved</span></footer>
+</div>
+<script>
+/* PROFILE PICTURES: put your own files in the /images folder.
+   The filenames are listed in README.md. Local images always take priority.
+   EDIT THE DETAILS BELOW.
+   Put full profile URLs in url. For a live preview, add an embed URL where supported:
+   YouTube: https://www.youtube.com/embed/videoseries?list=YOUR_PLAYLIST_ID
+   Telegram channel: https://t.me/YOUR_CHANNEL?embed=1
+   TikTok/Instagram previews may require an official embed URL from that platform.
+*/
+const CONFIG = {
+  businessName: "JV-60FPS",
+  creator: "JV-60FPS",
+  creatorNote: "This is the official social hub. Use these links to find and connect with me across platforms.",
+  contactNumber: "+8801932173560",
+  accounts: [
+    {name:"YouTube", handle:"@jv-60fps", url:"https://youtube.com/@jv-60fps", image:"images/youtube.jpg", embed:"", icon:"▶", tone:"#ff7777", tint:"rgba(255,65,65,.14)", description:"Watch our videos, updates, and latest uploads."},
+    {name:"TikTok", handle:"@jv_60fps", url:"https://www.tiktok.com/@jv_60fps", image:"images/tiktok1.jpg", embed:"", icon:"♪", tone:"#f5f5f5", tint:"rgba(255,255,255,.10)", description:"Main TikTok profile."},
+    {name:"Second TikTok", handle:"@joyvai8569", url:"https://www.tiktok.com/@joyvai8569", image:"images/tiktok2.jpg", embed:"", icon:"♪", tone:"#f5f5f5", tint:"rgba(255,255,255,.10)", description:"Second TikTok profile."},
+    {name:"Telegram Channel", handle:"@jv_60fps", url:"https://t.me/jv_60fps", image:"images/telegram-channel.jpg", embed:"", icon:"➤", tone:"#76caff", tint:"rgba(42,159,225,.15)", description:"Join the official channel for announcements and news."},
+    {name:"Telegram Admin", handle:"@jv_admin1", url:"https://t.me/jv_admin1", image:"images/telegram-admin.jpg", embed:"", icon:"✦", tone:"#76caff", tint:"rgba(42,159,225,.15)", description:"Contact the admin directly for assistance."},
+    {name:"Instagram", handle:"@adem_v3", url:"https://www.instagram.com/adem_v3/", image:"images/instagram.jpg", embed:"", icon:"◎", tone:"#ff9bc4", tint:"rgba(225,75,145,.15)", description:"See photos, reels, stories, and behind-the-scenes posts."}
+  ]
+};
+const safe = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.title = CONFIG.businessName + " | Official Social Hub";
+document.getElementById("brandName").textContent = CONFIG.businessName.toUpperCase();
+document.getElementById("heroName").textContent = CONFIG.businessName;
+document.getElementById("creatorText").innerHTML = "<strong>By " + safe(CONFIG.creator) + "</strong><br>" + safe(CONFIG.creatorNote);
+document.getElementById("footerName").textContent = "© " + new Date().getFullYear() + " " + CONFIG.businessName;
+const number = CONFIG.contactNumber.replace(/[^\d+]/g,"");
+document.getElementById("contactBtn").href = "tel:" + number;
+document.getElementById("contactBtn").textContent = CONFIG.contactNumber;
+document.getElementById("revealContact").addEventListener("click", () => {
+  const panel = document.getElementById("contactReveal");
+  panel.hidden = !panel.hidden;
+  document.getElementById("revealContact").setAttribute("aria-expanded", String(!panel.hidden));
+  document.getElementById("revealContact").textContent = panel.hidden ? "☎  Reveal phone number" : "Hide phone number";
+});
+document.getElementById("copyContact").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(CONFIG.contactNumber); document.getElementById("copyContact").textContent = "Copied!"; }
+  catch { document.getElementById("copyContact").textContent = "Select number to copy"; }
+});
+const grid = document.getElementById("cards");
+CONFIG.accounts.forEach((a,i)=>{
+  const card=document.createElement("article"); card.className="card";
+  const validUrl = /^https?:\/\//i.test(a.url) ? a.url : "#";
+  const hasEmbed = /^https:\/\//i.test(a.embed || "");
+  card.innerHTML = `<div class="card-top"><div class="icon avatar" id="avatar-${i}" style="--tone:${a.tone};--tint:${a.tint}">${safe(a.icon)}</div><div class="meta"><h3>${safe(a.name)}</h3><div class="handle">${safe(a.handle)}</div><div class="stats" id="stats-${i}" style="font-size:11px;color:var(--muted);margin-top:5px">Profile picture loaded from images folder</div></div><span class="live">Profile</span></div><p class="desc">${safe(a.description)}</p><div class="actions">${validUrl !== "#" ? `<a class="btn" href="${safe(validUrl)}" target="_blank" rel="noopener">Visit profile ↗</a>` : `<span class="btn secondary" aria-disabled="true">Link needed</span>`}${hasEmbed?`<button class="btn secondary" type="button" data-preview="${i}">Live preview</button>`:""}</div>${hasEmbed?`<div class="preview" id="preview-${i}"><iframe src="${safe(a.embed)}" loading="lazy" title="${safe(a.name)} preview" allowfullscreen></iframe></div>`:""}`;
+  const avatarBox = card.querySelector('.icon.avatar');
+  const localImg = document.createElement('img');
+  localImg.src = a.image; localImg.alt = a.name + ' profile picture'; localImg.loading = 'lazy';
+  localImg.onerror = () => { localImg.remove(); };
+  avatarBox.replaceChildren(localImg);
+  grid.appendChild(card);
+});
+
+async function loadLiveProfiles(){
+  const stats = document.querySelectorAll(".stats");
+  try {
+    const response = await fetch("/.netlify/functions/profiles", {headers:{"Accept":"application/json"}});
+    if(!response.ok) throw new Error("Profile service unavailable");
+    const payload = await response.json();
+    const rows = payload.profiles || {};
+    const mapping = [
+      ["youtube","YouTube"],
+      ["tiktok1","TikTok"],
+      ["tiktok2","Second TikTok"],
+      ["telegram_channel","Telegram Channel"],
+      ["telegram_admin","Telegram Admin"],
+      ["instagram","Instagram"]
+    ];
+    mapping.forEach(([key,label],i)=>{
+      const item = rows[key] || {};
+      const stat = document.getElementById("stats-"+i);
+      const avatar = document.getElementById("avatar-"+i);
+      // The manually uploaded image in /images always takes priority.
+      // Use the API avatar only when the local image is missing.
+      if(item.avatar && !avatar.querySelector("img")){
+        const img = document.createElement("img");
+        img.src = item.avatar; img.alt = label+" profile picture"; img.loading = "lazy";
+        img.onerror = ()=>{img.remove();};
+        avatar.replaceChildren(img);
+      }
+      const bits = [];
+      if(item.displayName) bits.push(item.displayName);
+      if(Number.isFinite(item.followers)) bits.push(item.followers.toLocaleString()+" followers");
+      if(Number.isFinite(item.subscribers)) bits.push(item.subscribers.toLocaleString()+" subscribers");
+      if(Number.isFinite(item.members)) bits.push(item.members.toLocaleString()+" members");
+      if(stat) stat.textContent = bits.length ? bits.join(" · ") : (item.status || "Profile link available");
+    });
+  } catch(e) {
+    stats.forEach(el=>el.textContent="Profile stats unavailable · Visit profile");
+  }
+}
+loadLiveProfiles();
+
+grid.addEventListener("click",e=>{
+ const b=e.target.closest("[data-preview]"); if(!b)return;
+ const p=document.getElementById("preview-"+b.dataset.preview);p.classList.toggle("show");
+ b.textContent=p.classList.contains("show")?"Hide preview":"Live preview";
+});
+</script>
+</body>
+</html>
